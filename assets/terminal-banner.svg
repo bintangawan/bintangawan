@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="324" viewBox="0 0 1000 324" role="img" aria-labelledby="title desc">
+  <title id="title">Bintang Kurniawan Herman — Developer</title>
+  <desc id="desc">A dark cyber-terminal inspired developer banner. Build systems. Break limits. Ship relentlessly.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101824"/><stop offset=".55" stop-color="#090e17"/><stop offset="1" stop-color="#14223a"/></linearGradient>
+    <linearGradient id="accent" x2="1" y2="0"><stop stop-color="#29fca6"/><stop offset="1" stop-color="#65d9ff"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#29fca6" stop-opacity=".23"/><stop offset="1" stop-color="#29fca6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8ab5d0" stroke-opacity=".085" stroke-width="1"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="998" height="322" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="324" fill="url(#bg)"/>
+    <rect width="1000" height="324" fill="url(#grid)"/>
+    <circle cx="850" cy="175" r="220" fill="url(#halo)"/>
+    <rect width="1000" height="4" fill="url(#accent)"/>
+    <rect x="0" y="4" width="1000" height="43" fill="#121b28" opacity=".98"/>
+    <path d="M0 47H1000" stroke="#30434b"/>
+    <circle cx="26" cy="25" r="5" fill="#ff6579"/>
+    <circle cx="44" cy="25" r="5" fill="#ffcb63"/>
+    <circle cx="62" cy="25" r="5" fill="#29fca6"/>
+    <g font-family="monospace">
+      <text x="85" y="30" fill="#a1afc0" font-size="13">bintangawan@github: ~/developer</text>
+      <circle cx="830" cy="25" r="4" fill="#29fca6"/>
+      <text x="844" y="30" fill="#a1afc0" font-size="12">SYSTEM ONLINE</text>
+      <text x="40" y="87" fill="#29fca6" font-size="14" letter-spacing="1.4">$ whoami</text>
+      <text x="38" y="144" fill="#f1f7fb" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.4">BINTANG KURNIAWAN</text>
+      <text x="38" y="204" fill="url(#accent)" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="900" letter-spacing="1.3">HERMAN</text>
+      <text x="42" y="238" fill="#a9c0d1" font-size="15" font-weight="bold">BACKEND ENGINEER  /  FULL-STACK DEVELOPER</text>
+      <rect x="40" y="260" width="573" height="1" fill="#334a53"/>
+      <text x="42" y="287" fill="#e3edf3" font-size="15">Build systems. Break limits. Ship relentlessly.</text>
+      <rect x="472" y="275" width="8" height="15" rx="1.5" fill="#29fca6">
+        <animate attributeName="opacity" values="1;1;0;0;1" dur="1.4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g fill="none" stroke-linejoin="round">
+      <path d="M682 91L727 66H886L962 140V239L919 281H749L682 218Z" stroke="#274653" stroke-width="1.1"/>
+      <path d="M706 110L748 85H873L935 147V227L900 262H767L706 207Z" stroke="#32717b" stroke-opacity=".7"/>
+      <circle cx="821" cy="174" r="92" stroke="#397e78" stroke-dasharray="3 8"/>
+      <circle cx="821" cy="174" r="72" stroke="#4ec3ac" stroke-opacity=".32"/>
+      <path d="M821 103L883 138V210L821 245L759 210V138Z" fill="#102a32" stroke="#26e7a1" stroke-width="2.5"/>
+      <path d="M805 144L775 174L805 204M837 144L867 174L837 204" stroke="#66d9ff" stroke-width="8" stroke-linecap="round"/>
+      <path d="M832 139L811 209" stroke="#29fca6" stroke-width="7" stroke-linecap="round"/>
+      <path d="M682 91H646V117M962 140H985V114M919 281V305H954" stroke="#47b8b0" stroke-opacity=".72"/>
+      <circle cx="682" cy="91" r="4" fill="#29fca6" stroke="none"/>
+      <circle cx="962" cy="140" r="4" fill="#65d9ff" stroke="none"/>
+      <circle cx="919" cy="281" r="4" fill="#29fca6" stroke="none"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="322" rx="22" fill="none" stroke="#36545d" stroke-width="2"/>
+</svg>
